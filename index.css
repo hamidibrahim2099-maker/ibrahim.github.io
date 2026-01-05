@@ -1,0 +1,97 @@
+html {
+    background-color: rgb(228, 226, 226);
+    padding: 15px;
+    font-family: "Roboto", sans-serif;
+    transition: .4s ease all;
+}
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px 30px;
+    min-height: 100vh;
+    box-shadow: 0 0 8px black;
+}
+.nom{
+    padding: 0;
+    border: 0;
+    margin: 0;
+    color: blue;
+    float: left;
+}
+.rouge {
+    color: red;
+}
+.enastic {
+    float: right;
+}
+.navDiv {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    margin-top: 80px;
+}
+.navDiv nav ul {
+    display: flex;
+    justify-content: left;
+}
+.navDiv nav ul li {
+    list-style: none;
+}
+.navDiv nav ul li a {
+    text-decoration: none;
+    margin-right: 13px;
+    font-size: 20px;
+    color: rgb(153, 0, 0);
+    font-weight: bold;
+}
+.contenu {
+    display: grid;
+    grid-template-columns: 20% 60% 20%;
+    justify-content: center;
+    margin-left: 30px;
+}
+.volet {
+    color: brown;
+    font-size: 10px;
+    min-width: 30vh;
+    max-height: 80vh;
+    box-shadow: 0 0 8px black;
+    background-color: whitesmoke;
+    padding: 10px 25px 10px 5px;
+    border-radius: 10px;
+    margin-top: 25px;
+    margin-right: 100px;
+}
+.detail {
+    font-size: 8px;
+}
+.detail div p {
+    font-size: 12px;
+}
+.personnel {
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+}
+.personnel h1 {
+    font-size: 25px;
+    justify-content: center;
+    text-align: center;
+}
+.personnel img {
+    place-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.personnel p {
+    justify-content: center;
+    text-align: center;
+}

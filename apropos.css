@@ -1,0 +1,59 @@
+
+html {
+    padding: 10px;
+    background-color: gray;
+    transition: .5s ease all;
+}
+body {
+    font-family: "Raleway", sans-serif;
+    background-color: white;
+    border-radius: 20px;
+    min-height: 100vh;
+    min-width: 100vh;
+    transition: .5s ease all;
+    padding: 20px;
+}
+.tete {
+    font-family:"Oswald", sans-serif ;
+    border-radius: 10px;
+    box-shadow: 3px 4px 7px 0;
+    max-width: 300px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    background-color: whitesmoke;
+    justify-content: center;
+}
+.container {
+    width: 80%;
+    margin: 60px auto;
+    box-shadow: 3px 4px 7px 0;
+    padding: 20px;
+    border-radius: 20px;
+}
+.container img{
+    margin: 0px 20px 5px 0px;
+    float: left;
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 90px;
+    shape-outside: margin-box;
+}
+.container p {
+    font-size: 15px;
+    
+}
+.retour {
+    font-size: 20px;
+    transition: .3s ease all;
+    padding: 10px;
+    text-decoration: none;
+}
+.retour:hover {
+    transition: .3s ease all;
+    background-color: whitesmoke;
+    border-radius: 30px;
+    box-shadow: 2px 2px 15px black;
+    text-decoration:dotted;
+}
